@@ -1,0 +1,28 @@
+.workspace .saved-label.dirty { color: #a07757; }
+.workspace .saved-label.dirty span,
+.workspace .editor-foot span.unsaved-state i { background: #c28b66; }
+.workspace .editor-foot span.unsaved-state { color: #a07757; }
+.workspace .secondary-btn:disabled { cursor: default; opacity: .45; }
+.workspace .preview-stage { display: grid; place-items: center; position: relative; overflow: auto; }
+.workspace .preview-stage.mobile-viewport { background: #e9eee8; }
+.workspace .preview-frame-shell { width: 100%; height: 100%; min-width: 0; background: #fff; transition: width .18s ease, box-shadow .18s ease; }
+.workspace .preview-frame-shell.mobile { width: min(390px, 100%); height: 100%; margin: 0 auto; box-shadow: 0 0 0 1px #dce4da, 0 5px 20px #34443a16; }
+.workspace .preview-frame-shell iframe { display: block; width: 100%; height: 100%; border: 0; background: #fff; }
+.workspace .preview-status,
+.workspace .preview-error { position: absolute; z-index: 1; bottom: 8px; left: 10px; right: 10px; display: flex; align-items: center; gap: 7px; padding: 8px 10px; border: 1px solid #dce4da; border-radius: 5px; background: #ffffffed; color: #69776b; box-shadow: 0 2px 8px #34443a12; font-size: 9px; }
+.workspace .preview-error { border-color: #ead9c9; background: #fbf6f0; color: #795e4a; }
+.workspace .preview-error button { margin-left: auto; border: 0; border-radius: 4px; padding: 5px 8px; background: #34443a; color: #fff; font-size: 8px; }
+.workspace .preview-placeholder { width: 100%; }
+.workspace .explorer-label.asset-folder { margin-top: 7px; border-top: 1px solid #edf0eb; padding-top: 10px; }
+.workspace .file-item { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.workspace .active-file-dirty { color: #b18458; }
+.workspace .asset-inspector { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 9px; padding: 14px; color: #78877b; text-align: center; font-size: 9px; }
+.workspace .asset-inspector img { max-width: 100%; max-height: 55%; object-fit: contain; border: 1px solid #e7ece5; border-radius: 5px; background: #f6f8f5; }
+.workspace .asset-inspector b { color: #34443a; font-size: 10px; overflow-wrap: anywhere; }
+.workspace .asset-inspector a { color: #58715a; font-weight: 650; }
+@media (max-width: 760px) {
+  .workspace .preview-frame-shell.mobile { width: min(390px, 100%); }
+  .workspace .workspace-notice { margin-top: 5px; }
+}
+.workspace .workspace-notice .fallback-btn{margin-left:auto;flex:none;border:1px solid #a6b9a5;border-radius:4px;background:#fff;color:#34443a;padding:6px 9px;font-size:9px;font-weight:650}.workspace .workspace-notice .fallback-btn:disabled{opacity:.55;cursor:wait}@media(max-width:760px){.workspace .workspace-notice .fallback-btn{padding:5px 7px;font-size:8px}}
+.workspace .generation-source{display:inline-flex;width:fit-content;max-width:100%;margin-top:2px;padding:4px 7px;border:1px solid #dce6da;border-radius:999px;background:#eef2ed;color:#34443a;font-size:8px;font-weight:650;white-space:normal}.workspace .generation-source.is-fallback{border-color:#a6b9a5;background:#dce6da}.workspace .generation-source.is-qwen{color:#66756b}
