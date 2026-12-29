@@ -756,7 +756,7 @@ Possible future improvements include:
 
 ### Medium Article
 
-[Add your Sketch2Site Medium article link after publishing]
+[https://medium.com/@SreejaShetty/from-qwen-vision-to-sketch2site-engineering-an-ai-powered-website-generator-d59da7fcad27]
 
 
 If you find Sketch2Site interesting, feel free to explore the repository and learn more about the implementation.
